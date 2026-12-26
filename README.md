@@ -1,36 +1,8 @@
+# I don't have a clue what I'm doing, I'm just doing it. :D
 
-<p align="center">
-  
-</p>
 
-<h1 align="center">Hi there, I'm Rexolt 👋</h1>
 
-<p align="center">
-  <strong>Full-Stack Developer | Privacy Advocate</strong>
-</p>
-
-<p align="center">
-  <!--<a href="https://halomotion.com">Halomotion</a> • <a href="https://null.reviews">NULL.REVIEWS</a> •--> <a href="https://ko-fi.com/Rexolt">Support My Work</a>
-</p>
-
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=Rexolt&icon=0&color=0" alt="Views" />
-</p>
-
----
-
-### 🚀 About Me
-
-I'm an **18-year-old student from Hungary** 🇭🇺, deeply interested in the intersection of software engineering and cinematic arts. I focus on building high-performance applications while constantly expanding my technical horizon.
-
-- 🌱 **Currently Learning:** **Python** 🐍 and **Rust** 🦀.
-
-- 💬 **Ask me about:** Next.js, React, UI/UX Design, or Cybersecurity.
-- 📫 **How to reach me:** Feel free to connect for collaborations or just a chat!
-
----
-
-### 💻 Tech Stack
+### Tech Stack
 
 <div align="center">
 
@@ -45,7 +17,7 @@ I'm an **18-year-old student from Hungary** 🇭🇺, deeply interested in the i
 
 ---
 
-### 📊 GitHub Activity
+### GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Rexolt&theme=dark&hide_border=false&include_all_commits=true&count_private=true" width="48%" />
@@ -58,26 +30,12 @@ I'm an **18-year-old student from Hungary** 🇭🇺, deeply interested in the i
 
 ---
 
-### ✍️ Inspiration
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
 
----
-
-### 🐍 Contribution Map
+### Contribution Map
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rexolt/Rexolt/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rexolt/Rexolt/output/github-snake.svg" />
   <img alt="github-snake" src="https://raw.githubusercontent.com/Rexolt/Rexolt/output/github-snake.svg" />
 </picture>
-</p>
-
----
-
-<p align="center">
-  <a href="https://ko-fi.com/Rexolt">
-    <img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support me on Ko-fi" />
-  </a>
 </p>
